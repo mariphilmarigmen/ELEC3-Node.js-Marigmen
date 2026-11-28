@@ -1,0 +1,16 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "Node.js Setup Activity",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "MARIGMEN, MARIPHIL A.",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
